@@ -2,7 +2,7 @@
 
 I'm interested in cybersecurity and understanding how systems communicate.
 
-I enjoy learning how to think through problems. Sometimes that means turning a five-minute question into an eight-hour investigation.
+I enjoy learning how to think through problems. Sometimes that means turning a five minute question into an eight hour investigation.
 
 ### Research & Projects
 
